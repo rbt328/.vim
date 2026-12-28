@@ -37,7 +37,7 @@ colorscheme PaperColor
 "plugin
 call plug#begin()
 Plug 'junegunn/fzf'
-Plug 'junegunn/fzf.vim'
+Plug 'junegunn/fzf.vim', {'commit': 'ddc14a6'}
 Plug 'preservim/nerdtree', { 'on': 'NERDTreeToggle'  }
 call plug#end()
 
